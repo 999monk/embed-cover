@@ -1,0 +1,14 @@
+[package]
+name = "embed-cover"
+version = "0.1.0"
+edition = "2024"
+description = "Incrusta portadas en archivos de audio de forma simple"
+authors = ["787bruja"]
+
+[dependencies]
+lofty = "0.22"
+clap = { version = "4", features = ["derive"] }
+walkdir = "2"
+image = "0.25"
+anyhow = "1"
+colored = "2"
